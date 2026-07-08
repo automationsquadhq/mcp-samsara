@@ -394,4 +394,4 @@ You now have the Samsara MCP running on all your platforms! 🎉
 Questions? Issues? 
 - GitHub: https://github.com/YOUR_USERNAME/mcp-samsara/issues
 - Discord: https://discord.gg/automation-squad
-- Email: support@automationsquad.com
+- Email: rob@matrix.digital

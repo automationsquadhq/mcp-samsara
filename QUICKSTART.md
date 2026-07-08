@@ -165,7 +165,7 @@ Your API token doesn't have sufficient permissions. You need Admin or API Admini
 ### Still having issues?
 
 - Join our [Discord community](https://discord.gg/automation-squad)
-- Email: support@automationsquad.com
+- Email: rob@matrix.digital
 - Check [GitHub issues](https://github.com/automation-squad/mcp-samsara/issues)
 
 ---

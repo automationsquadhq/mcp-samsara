@@ -178,6 +178,6 @@ After you've tested it locally:
 
 ---
 
-**Questions?** Open an issue or email support@automationsquad.com
+**Questions?** Open an issue or email rob@matrix.digital
 
 **Let's automate some fleet management! 🚚**

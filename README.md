@@ -302,7 +302,7 @@ mcp-samsara/
 
 **Beta Users:**
 - Join our [Discord community](https://discord.gg/automation-squad)
-- Email: support@automationsquad.com
+- Email: rob@matrix.digital
 - GitHub Issues: [Report a bug](https://github.com/automation-squad/mcp-samsara/issues)
 
 ---
