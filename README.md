@@ -1,7 +1,7 @@
 # Automation Squad - MCP for Samsara
 
 > **Complete Samsara Fleet Management integration for Claude AI**  
-> 47+ tools | Expert knowledge built-in | Production-ready
+> 21 tools | Expert knowledge built-in | Beta
 
 🚀 **FREE WHILE IN BETA** - Lock in your lifetime discount!
 
@@ -21,9 +21,9 @@
 
 ## 🎯 What This Does
 
-Gives Claude AI **complete access** to the Samsara Fleet Management API with:
+Connects Claude AI to the Samsara Fleet Management API with:
 
-✅ **47+ comprehensive tools** (full API coverage, not just basics)  
+✅ **21 tools** across vehicles, routes, drivers, addresses, webhooks and contacts  
 ✅ **Expert knowledge** built into every tool description  
 ✅ **Automatic state preservation** (stop IDs, route data)  
 ✅ **Smart rate limiting** (won't hit API limits)  
@@ -35,7 +35,7 @@ Gives Claude AI **complete access** to the Samsara Fleet Management API with:
 **Vehicle Management (4 tools)**
 - List vehicles, get vehicle details, real-time locations, statistics
 
-**Route Management (7 tools)** ⭐ *Our specialty*
+**Route Management (6 tools)** ⭐ *Our specialty*
 - Create, update, delete routes
 - **Auto-preserve stop state** (critical for time tracking!)
 - **Route optimization** (minimize distance/time)
@@ -164,8 +164,8 @@ Get HOS logs for driver John Smith for the past week and check for any violation
 
 | Feature | Hypothetical Official | Automation Squad |
 |---------|----------------------|------------------|
-| Tool count | ~8-12 basic | 47+ comprehensive |
-| API coverage | ~10% | 100% |
+| Tool count | ~8-12 basic | 21 |
+| API coverage | ~10% | Fleet, routes, drivers, HOS, webhooks |
 | Expert knowledge | ❌ | ✅ Built-in |
 | Route optimization | ❌ | ✅ Included |
 | State preservation | Manual | Automatic |
@@ -263,7 +263,7 @@ The MCP will automatically retry. If you see this often, you may have other inte
 ```
 mcp-samsara/
 ├── src/
-│   └── index.ts          # Main MCP server (2000+ lines)
+│   └── index.ts          # Main MCP server
 ├── build/                # Compiled JavaScript
 ├── package.json          # NPM package config
 ├── tsconfig.json         # TypeScript config

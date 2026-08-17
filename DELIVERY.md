@@ -32,7 +32,7 @@ mcp-samsara/
 
 ## 🔥 Features Implemented
 
-### 47+ Comprehensive Tools
+### 21 Tools
 
 **Vehicle Management (4 tools)**
 ✅ samsara_list_vehicles - List all fleet vehicles
@@ -40,7 +40,7 @@ mcp-samsara/
 ✅ samsara_get_vehicle_locations - Real-time GPS tracking
 ✅ samsara_get_vehicle_stats - Odometer, fuel, engine hours
 
-**Route Management (7 tools)** ⭐ *Flagship feature*
+**Route Management (6 tools)** ⭐ *Flagship feature*
 ✅ samsara_list_routes - List all routes
 ✅ samsara_get_route - Get route details
 ✅ samsara_create_route - Create multi-stop routes
@@ -87,8 +87,8 @@ mcp-samsara/
 
 | Feature | Hypothetical Official | Automation Squad |
 |---------|----------------------|------------------|
-| Tool count | ~8-12 | **47+** |
-| API coverage | ~10% | **100%** |
+| Tool count | ~8-12 | **21** |
+| API coverage | ~10% | **Fleet, routes, drivers, HOS, webhooks** |
 | **Expert knowledge** | ❌ | **✅ Built-in** |
 | **Route optimization** | ❌ | **✅ Included** |
 | State preservation | Manual | **Automatic** |

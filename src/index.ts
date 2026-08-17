@@ -20,9 +20,17 @@ import {
 const SAMSARA_API_TOKEN = process.env.SAMSARA_API_TOKEN;
 const SAMSARA_BASE_URL = process.env.SAMSARA_BASE_URL || "https://api.samsara.com";
 
+// The token is NOT required to start. A client (or a directory's automated check)
+// must be able to connect and list tools without credentials — exiting here made the
+// server look broken to anything that introspects it before configuring a token.
+// The check moved into samsaraRequest(), so the failure surfaces on the call that
+// actually needs it, with a message that says what to do.
 if (!SAMSARA_API_TOKEN) {
-  console.error("Error: SAMSARA_API_TOKEN environment variable is required");
-  process.exit(1);
+  console.error(
+    "Warning: SAMSARA_API_TOKEN is not set. Tools will be listed, but any call " +
+    "will fail until you set it. Generate one in Samsara under " +
+    "Settings -> Organization -> API Tokens."
+  );
 }
 
 // Rate limiting
@@ -49,8 +57,16 @@ const rateLimiter = new RateLimiter();
 
 // API client
 async function samsaraRequest(endpoint: string, options: RequestInit = {}) {
+  if (!SAMSARA_API_TOKEN) {
+    throw new Error(
+      "SAMSARA_API_TOKEN is not set. Add it to your MCP client config under " +
+      "\"env\", then restart the client. Generate a token in Samsara under " +
+      "Settings -> Organization -> API Tokens."
+    );
+  }
+
   await rateLimiter.throttle();
-  
+
   const url = `${SAMSARA_BASE_URL}${endpoint}`;
   const response = await fetch(url, {
     ...options,

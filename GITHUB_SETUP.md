@@ -23,7 +23,7 @@ git add .
 # First commit
 git commit -m "Initial release: MCP for Samsara v1.0.0-beta.1
 
-- 47+ comprehensive tools for Samsara Fleet Management API
+- 21 tools for the Samsara Fleet Management API
 - Automatic stop state preservation
 - Built-in route optimization
 - Production-ready with full documentation
@@ -44,7 +44,7 @@ git push -u origin main
 git tag -a v1.0.0-beta.1 -m "Beta Release 1
 
 Features:
-- 47+ Samsara API tools
+- 21 Samsara API tools
 - Automatic stop state preservation
 - Route optimization
 - Complete documentation
@@ -72,7 +72,7 @@ git push origin v1.0.0-beta.1
 
 ## What's Included
 
-✅ **47+ comprehensive tools** (full API coverage)
+✅ **21 tools** across vehicles, routes, drivers, addresses, webhooks and contacts
 ✅ **Automatic stop state preservation** (our secret sauce!)
 ✅ **Built-in route optimization** (value-add feature)
 ✅ **Production-ready** with complete documentation

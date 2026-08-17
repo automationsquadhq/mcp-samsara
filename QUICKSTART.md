@@ -165,7 +165,7 @@ Your API token doesn't have sufficient permissions. You need Admin or API Admini
 
 ## Next Steps
 
-- Read the [full README](README.md) for all 47 tools
+- Read the [full README](README.md) for all 21 tools
 - Check out [example use cases](EXAMPLES.md)
 - Join the beta to lock in your discount!
 
