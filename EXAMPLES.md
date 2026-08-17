@@ -314,8 +314,8 @@ Claude can guide you through webhook setup, route creation patterns, and automat
 ## 📚 More Examples
 
 Want more? Join our community:
-- [Discord](https://discord.gg/automation-squad)
-- [GitHub Discussions](https://github.com/automation-squad/mcp-samsara/discussions)
+- [Automation Squad community](https://www.skool.com/automationsquad)
+- [GitHub Issues](https://github.com/AutomationSquadOS/mcp-samsara/issues)
 
 Share your use cases and learn from others!
 

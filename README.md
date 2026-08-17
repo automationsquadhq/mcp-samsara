@@ -70,15 +70,15 @@ Gives Claude AI **complete access** to the Samsara Fleet Management API with:
 ### Installation
 
 ```bash
-# Install via npm
-npm install -g @automation-squad/mcp-samsara
-
-# Or clone and build locally
-git clone https://github.com/automation-squad/mcp-samsara
+git clone https://github.com/AutomationSquadOS/mcp-samsara
 cd mcp-samsara
 npm install
 npm run build
 ```
+
+> **Note:** the npm package `@automation-squad/mcp-samsara` is not published yet, so
+> clone-and-build is the only install path that works today. When it ships, an `npx`
+> one-liner will replace the steps above.
 
 ### Configuration
 
@@ -91,8 +91,8 @@ Add to your Claude Desktop config file:
 {
   "mcpServers": {
     "samsara": {
-      "command": "npx",
-      "args": ["-y", "@automation-squad/mcp-samsara"],
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-samsara/build/index.js"],
       "env": {
         "SAMSARA_API_TOKEN": "your-api-token-here",
         "SAMSARA_BASE_URL": "https://api.samsara.com"
@@ -101,6 +101,9 @@ Add to your Claude Desktop config file:
   }
 }
 ```
+
+Replace `/absolute/path/to/mcp-samsara` with wherever you cloned the repo. The path must
+be absolute — Claude Desktop does not resolve `~` or relative paths.
 
 **EU customers:** Use `https://api.eu.samsara.com` for SAMSARA_BASE_URL
 
@@ -301,9 +304,9 @@ mcp-samsara/
 ## 💬 Support
 
 **Beta Users:**
-- Join our [Discord community](https://discord.gg/automation-squad)
+- Join the [Automation Squad community](https://www.skool.com/automationsquad)
 - Email: rob@matrix.digital
-- GitHub Issues: [Report a bug](https://github.com/automation-squad/mcp-samsara/issues)
+- GitHub Issues: [Report a bug](https://github.com/AutomationSquadOS/mcp-samsara/issues)
 
 ---
 
@@ -321,15 +324,13 @@ Built with ❤️ by **Automation Squad**
 
 ---
 
-## ⭐ Beta Pricing
+## ⭐ More from Automation Squad
 
-🚀 **FREE during beta!**
+**Docs, install steps and what this server does not do:**
+[automationsquad.com/mcp/samsara](https://automationsquad.com/mcp/samsara/)
 
-Get lifetime 75% discount when we launch:
-- Beta users: $7.25/month (normally $29)
-- First 1,000 users: **FREE FOREVER**
-
-[Join Beta Waitlist →](https://automationsquad.com/beta)
+**The AI Five** — five things worth knowing about AI and automation, weekly.
+[Subscribe free →](https://automationsquad.com/newsletter/)
 
 ---
 

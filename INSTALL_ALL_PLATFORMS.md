@@ -23,9 +23,11 @@ This guide covers installing the Samsara MCP on:
 
 ---
 
-## Method 1: Install from NPM (Easiest)
+## Method 1: Install from NPM (not available yet)
 
-**Once published to NPM:**
+⚠️ **`@automation-squad/mcp-samsara` has not been published to npm.** This command will
+fail today — use Method 2 (from source) below. It is documented here only so the steps
+are ready when the package ships.
 
 ```bash
 npm install -g @automation-squad/mcp-samsara
@@ -35,9 +37,13 @@ Then skip to platform-specific config below!
 
 ---
 
-## Method 2: Install from Local Build (Use NOW!)
+## Method 2: Build from source (use this today)
 
-If NPM isn't published yet, install locally:
+The only working install path right now:
+
+Download `mcp-samsara-v1.0.0-beta.1.tar.gz` from the
+[v1.0.0-beta.1 release](https://github.com/AutomationSquadOS/mcp-samsara/releases/tag/v1.0.0-beta.1),
+then:
 
 ```bash
 # Extract the tarball
@@ -65,23 +71,6 @@ npm link
 - **macOS:** `~/Library/Application Support/Claude/claude_desktop_config.json`
 - **Windows:** `%APPDATA%\Claude\claude_desktop_config.json`
 
-**From NPM:**
-```json
-{
-  "mcpServers": {
-    "samsara": {
-      "command": "npx",
-      "args": ["-y", "@automation-squad/mcp-samsara"],
-      "env": {
-        "SAMSARA_API_TOKEN": "your-token-here",
-        "SAMSARA_BASE_URL": "https://api.samsara.com"
-      }
-    }
-  }
-}
-```
-
-**From Local Build:**
 ```json
 {
   "mcpServers": {
@@ -116,7 +105,7 @@ List all my Samsara vehicles
 
 Claude Code looks for MCPs in `~/.claude/mcp-servers/`
 
-**From NPM (once published):**
+**Standard (pointing at your built clone):**
 
 Create `~/.claude/mcp-servers/samsara/config.json`:
 
@@ -125,8 +114,8 @@ mkdir -p ~/.claude/mcp-servers/samsara
 
 cat > ~/.claude/mcp-servers/samsara/config.json << 'EOF'
 {
-  "command": "npx",
-  "args": ["-y", "@automation-squad/mcp-samsara"],
+  "command": "node",
+  "args": ["/absolute/path/to/mcp-samsara/build/index.js"],
   "env": {
     "SAMSARA_API_TOKEN": "your-token-here",
     "SAMSARA_BASE_URL": "https://api.samsara.com"
@@ -135,7 +124,7 @@ cat > ~/.claude/mcp-servers/samsara/config.json << 'EOF'
 EOF
 ```
 
-**From Local Build:**
+**If you copied the folder into the MCP servers directory:**
 
 ```bash
 # Copy your MCP to the servers directory
@@ -169,15 +158,15 @@ claude-code
 
 Antigravity uses the **same directory** as Claude Code!
 
-**From NPM:**
+**Standard (pointing at your built clone):**
 
 ```bash
 mkdir -p ~/.claude/mcp-servers/samsara
 
 cat > ~/.claude/mcp-servers/samsara/config.json << 'EOF'
 {
-  "command": "npx",
-  "args": ["-y", "@automation-squad/mcp-samsara"],
+  "command": "node",
+  "args": ["/absolute/path/to/mcp-samsara/build/index.js"],
   "env": {
     "SAMSARA_API_TOKEN": "your-token-here",
     "SAMSARA_BASE_URL": "https://api.samsara.com"
@@ -186,7 +175,7 @@ cat > ~/.claude/mcp-servers/samsara/config.json << 'EOF'
 EOF
 ```
 
-**From Local Build:**
+**If you copied the folder into the MCP servers directory:**
 
 If you already did Claude Code setup, **you're done!** Same directory.
 
@@ -232,8 +221,8 @@ Same setup as Claude Code (uses `~/.claude/mcp-servers/`)
 {
   "mcp.servers": {
     "samsara": {
-      "command": "npx",
-      "args": ["-y", "@automation-squad/mcp-samsara"],
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-samsara/build/index.js"],
       "env": {
         "SAMSARA_API_TOKEN": "your-token-here",
         "SAMSARA_BASE_URL": "https://api.samsara.com"
@@ -392,6 +381,6 @@ You now have the Samsara MCP running on all your platforms! 🎉
 **Next:** Start automating your fleet management! 🚚
 
 Questions? Issues? 
-- GitHub: https://github.com/YOUR_USERNAME/mcp-samsara/issues
-- Discord: https://discord.gg/automation-squad
+- GitHub: https://github.com/AutomationSquadOS/mcp-samsara/issues
+- Community: https://www.skool.com/automationsquad
 - Email: rob@matrix.digital

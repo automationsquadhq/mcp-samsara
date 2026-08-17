@@ -82,7 +82,8 @@ git push origin v1.0.0-beta.1
 ## Quick Start
 
 ```bash
-npm install -g @automation-squad/mcp-samsara
+git clone https://github.com/AutomationSquadOS/mcp-samsara
+cd mcp-samsara && npm install && npm run build
 ```
 
 See [README.md](README.md) for full installation instructions.
@@ -96,7 +97,7 @@ When we launch paid plans:
 - Individual: $29/month (beta users: $7.25/mo)
 - All-Access: $299/month (beta users: $74.75/mo)
 
-[Join Beta →](https://automationsquad.com/beta)
+[Join Beta →](https://automationsquad.com/mcp/samsara/)
 
 ## What's New
 

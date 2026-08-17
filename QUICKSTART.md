@@ -16,22 +16,15 @@ Get up and running in **5 minutes**!
 
 ## Step 2: Install the MCP
 
-Choose one method:
-
-### Method A: NPM (Recommended)
-
 ```bash
-npm install -g @automation-squad/mcp-samsara
-```
-
-### Method B: From Source
-
-```bash
-git clone https://github.com/automation-squad/mcp-samsara
+git clone https://github.com/AutomationSquadOS/mcp-samsara
 cd mcp-samsara
 npm install
 npm run build
 ```
+
+Building from source is currently the only install path — the npm package
+`@automation-squad/mcp-samsara` has not been published yet.
 
 ---
 
@@ -53,8 +46,8 @@ If the file doesn't exist, create it with this content:
 {
   "mcpServers": {
     "samsara": {
-      "command": "npx",
-      "args": ["-y", "@automation-squad/mcp-samsara"],
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-samsara/build/index.js"],
       "env": {
         "SAMSARA_API_TOKEN": "paste-your-token-here",
         "SAMSARA_BASE_URL": "https://api.samsara.com"
@@ -77,8 +70,8 @@ Add the Samsara config to your existing `mcpServers` object:
       ...
     },
     "samsara": {
-      "command": "npx",
-      "args": ["-y", "@automation-squad/mcp-samsara"],
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-samsara/build/index.js"],
       "env": {
         "SAMSARA_API_TOKEN": "your-token-here",
         "SAMSARA_BASE_URL": "https://api.samsara.com"
@@ -164,9 +157,9 @@ Your API token doesn't have sufficient permissions. You need Admin or API Admini
 
 ### Still having issues?
 
-- Join our [Discord community](https://discord.gg/automation-squad)
+- Join our [Automation Squad community](https://www.skool.com/automationsquad)
 - Email: rob@matrix.digital
-- Check [GitHub issues](https://github.com/automation-squad/mcp-samsara/issues)
+- Check [GitHub issues](https://github.com/AutomationSquadOS/mcp-samsara/issues)
 
 ---
 

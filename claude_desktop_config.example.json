@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "samsara": {
-      "command": "npx",
-      "args": ["-y", "@automation-squad/mcp-samsara"],
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-samsara/build/index.js"],
       "env": {
         "SAMSARA_API_TOKEN": "YOUR_SAMSARA_API_TOKEN_HERE",
         "SAMSARA_BASE_URL": "https://api.samsara.com"

@@ -171,11 +171,14 @@ mcp-samsara/
 
 ## 🚀 Installation
 
-### Quick Install (NPM)
+### Quick Install (from source)
 
 ```bash
-npm install -g @automation-squad/mcp-samsara
+git clone https://github.com/AutomationSquadOS/mcp-samsara
+cd mcp-samsara && npm install && npm run build
 ```
+
+The npm package `@automation-squad/mcp-samsara` is not published yet.
 
 ### Configure Claude Desktop
 
@@ -185,8 +188,8 @@ Add to `claude_desktop_config.json`:
 {
   "mcpServers": {
     "samsara": {
-      "command": "npx",
-      "args": ["-y", "@automation-squad/mcp-samsara"],
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-samsara/build/index.js"],
       "env": {
         "SAMSARA_API_TOKEN": "your-token-here",
         "SAMSARA_BASE_URL": "https://api.samsara.com"
