@@ -24,7 +24,7 @@ Check `package.json` name field:
 
 ```json
 {
-  "name": "@automation-squad/mcp-samsara",
+  "name": "@automationsquad/mcp-samsara",
   ...
 }
 ```
@@ -35,7 +35,7 @@ Check `package.json` name field:
 - Requires creating NPM organization "automation-squad"
 - Go to: https://www.npmjs.com/org/create
 - Name: `automation-squad`
-- Keep name as: `@automation-squad/mcp-samsara`
+- Keep name as: `@automationsquad/mcp-samsara`
 
 **Option B: Use your username**
 - Change to: `@yourusername/mcp-samsara`
@@ -45,7 +45,7 @@ Check `package.json` name field:
 
 ```bash
 # Check if name is available
-npm view @automation-squad/mcp-samsara
+npm view @automationsquad/mcp-samsara
 
 # If it returns "npm ERR! 404" - good! Name is available
 # If it shows package details - name is taken, choose another
@@ -77,24 +77,24 @@ npm publish
 
 **You should see:**
 ```
-+ @automation-squad/mcp-samsara@1.0.0-beta.1
++ @automationsquad/mcp-samsara@1.0.0-beta.1
 ```
 
 ### 6. Verify Publication
 
 ```bash
 # Check it's live
-npm view @automation-squad/mcp-samsara
+npm view @automationsquad/mcp-samsara
 
 # Try installing it
-npm install -g @automation-squad/mcp-samsara
+npm install -g @automationsquad/mcp-samsara
 ```
 
 ## Update Package README on NPM
 
 The README.md in your package will automatically appear on NPM!
 
-Visit: https://www.npmjs.com/package/@automation-squad/mcp-samsara
+Visit: https://www.npmjs.com/package/@automationsquad/mcp-samsara
 
 ## Future Updates
 
@@ -146,8 +146,8 @@ npm publish --access public
 After publishing, add badges to README.md:
 
 ```markdown
-[![npm version](https://badge.fury.io/js/@automation-squad%2Fmcp-samsara.svg)](https://www.npmjs.com/package/@automation-squad/mcp-samsara)
-[![npm downloads](https://img.shields.io/npm/dm/@automation-squad/mcp-samsara.svg)](https://www.npmjs.com/package/@automation-squad/mcp-samsara)
+[![npm version](https://badge.fury.io/js/@automation-squad%2Fmcp-samsara.svg)](https://www.npmjs.com/package/@automationsquad/mcp-samsara)
+[![npm downloads](https://img.shields.io/npm/dm/@automationsquad/mcp-samsara.svg)](https://www.npmjs.com/package/@automationsquad/mcp-samsara)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 ```
 
@@ -156,7 +156,7 @@ After publishing, add badges to README.md:
 Your MCP is now on NPM! Anyone can install it with:
 
 ```bash
-npm install -g @automation-squad/mcp-samsara
+npm install -g @automationsquad/mcp-samsara
 ```
 
 ## Next Steps

@@ -1,11 +1,16 @@
 {
-  "name": "@automation-squad/mcp-samsara",
+  "name": "@automationsquad/mcp-samsara",
   "version": "1.0.0-beta.1",
   "description": "Automation Squad MCP for Samsara - Complete fleet management integration with expert knowledge built-in",
   "type": "module",
   "bin": {
     "mcp-samsara": "./build/index.js"
   },
+  "files": [
+    "build/",
+    "claude_desktop_config.example.json",
+    "NOTICE"
+  ],
   "scripts": {
     "build": "tsc && chmod +x build/index.js",
     "watch": "tsc --watch",
@@ -32,5 +37,16 @@
   "engines": {
     "node": ">=18.0.0"
   },
-  "disclaimer": "⚠️ UNOFFICIAL: This is an unofficial third-party MCP server. Not affiliated with, endorsed by, or sponsored by Samsara Inc. Samsara® is a registered trademark of Samsara Inc. Built using Samsara's public API."
+  "disclaimer": "\u26a0\ufe0f UNOFFICIAL: This is an unofficial third-party MCP server. Not affiliated with, endorsed by, or sponsored by Samsara Inc. Samsara\u00ae is a registered trademark of Samsara Inc. Built using Samsara's public API.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AutomationSquadOS/mcp-samsara.git"
+  },
+  "homepage": "https://automationsquad.com/mcp/samsara/",
+  "bugs": {
+    "url": "https://github.com/AutomationSquadOS/mcp-samsara/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }

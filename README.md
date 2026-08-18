@@ -78,7 +78,7 @@ npm install
 npm run build
 ```
 
-> **Note:** the npm package `@automation-squad/mcp-samsara` is not published yet, so
+> **Note:** the npm package `@automationsquad/mcp-samsara` is not published yet, so
 > clone-and-build is the only install path that works today. When it ships, an `npx`
 > one-liner will replace the steps above.
 

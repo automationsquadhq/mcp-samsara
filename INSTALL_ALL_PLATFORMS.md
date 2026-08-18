@@ -25,12 +25,12 @@ This guide covers installing the Samsara MCP on:
 
 ## Method 1: Install from NPM (not available yet)
 
-⚠️ **`@automation-squad/mcp-samsara` has not been published to npm.** This command will
+⚠️ **`@automationsquad/mcp-samsara` has not been published to npm.** This command will
 fail today — use Method 2 (from source) below. It is documented here only so the steps
 are ready when the package ships.
 
 ```bash
-npm install -g @automation-squad/mcp-samsara
+npm install -g @automationsquad/mcp-samsara
 ```
 
 Then skip to platform-specific config below!

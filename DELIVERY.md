@@ -178,7 +178,7 @@ git clone https://github.com/AutomationSquadOS/mcp-samsara
 cd mcp-samsara && npm install && npm run build
 ```
 
-The npm package `@automation-squad/mcp-samsara` is not published yet.
+The npm package `@automationsquad/mcp-samsara` is not published yet.
 
 ### Configure Claude Desktop
 

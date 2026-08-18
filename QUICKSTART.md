@@ -24,7 +24,7 @@ npm run build
 ```
 
 Building from source is currently the only install path — the npm package
-`@automation-squad/mcp-samsara` has not been published yet.
+`@automationsquad/mcp-samsara` has not been published yet.
 
 ---
 
