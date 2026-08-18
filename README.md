@@ -3,8 +3,6 @@
 > **Complete Samsara Fleet Management integration for Claude AI**  
 > 21 tools | Expert knowledge built-in | Beta
 
-🚀 **FREE WHILE IN BETA** - Lock in your lifetime discount!
-
 ---
 
 ## ⚠️ Important Disclaimer

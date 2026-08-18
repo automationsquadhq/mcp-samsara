@@ -168,16 +168,6 @@ Create a webhook to https://myapp.com/webhook for route updates
 
 ---
 
-## 🚀 Ready to Publish?
-
-After you've tested it locally:
-
-1. **GitHub:** Follow `GITHUB_SETUP.md`
-2. **NPM:** Follow `NPM_SETUP.md`
-3. **Announce:** Share on social media!
-
----
-
 **Questions?** Open an issue or email rob@matrix.digital
 
 **Let's automate some fleet management! 🚚**
