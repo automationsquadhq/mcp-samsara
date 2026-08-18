@@ -1,0 +1,61 @@
+# Publish to npm on a version tag, using npm Trusted Publishing (OIDC).
+#
+# Why OIDC rather than an NPM_TOKEN secret: no long-lived publish credential
+# exists anywhere — not in repo secrets, not on a laptop. npm verifies the
+# workflow's identity directly, and provenance attestation is generated
+# automatically, so the npm page shows which commit and workflow built the
+# tarball.
+#
+# ONE-TIME SETUP on npmjs.com (per package, done by an org owner):
+#   Package -> Settings -> Publishing access -> Trusted Publisher
+#     Publisher:  GitHub Actions
+#     Repository: AutomationSquadOS/mcp-samsara
+#     Workflow:   publish.yml
+#
+# After that, publishing is: git tag v1.0.0-beta.2 && git push origin v1.0.0-beta.2
+name: Publish to npm
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # required for OIDC — without it npm cannot verify the workflow
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          registry-url: https://registry.npmjs.org
+
+      # npm 11.5.1+ is required for trusted publishing.
+      - run: npm install -g npm@latest
+
+      - run: npm ci || npm install
+
+      - run: npm run build
+
+      # The gate that matters: an MCP server must answer introspection with no
+      # credentials. This is exactly what directory checks (Glama) run, so a
+      # regression fails the release rather than shipping.
+      - name: Verify the server starts and lists tools without credentials
+        run: |
+          out=$(printf '%s\n%s\n' \
+            '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"ci","version":"1"}}}' \
+            '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}' \
+            | node build/index.js 2>/dev/null)
+          echo "$out" | node -e '
+            let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{
+              const tools=s.trim().split("\n").map(l=>{try{return JSON.parse(l)}catch{return null}})
+                .filter(Boolean).find(m=>m.id===2)?.result?.tools;
+              if(!tools?.length){console.error("FAILED: no tools returned");process.exit(1)}
+              console.log(`OK: ${tools.length} tools listed with no credentials`);
+            })'
+
+      - run: npm publish --access public --provenance
