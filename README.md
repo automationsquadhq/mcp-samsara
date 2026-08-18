@@ -17,6 +17,8 @@
 
 **Samsara®** is a registered trademark of Samsara Inc.
 
+See [NOTICE](NOTICE) for the full third-party disclaimer. Licence: [MIT](LICENSE).
+
 ---
 
 ## 🎯 What This Does

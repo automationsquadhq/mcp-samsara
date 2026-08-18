@@ -1,0 +1,14 @@
+NOTICE
+======
+
+DISCLAIMER: This software is an unofficial third-party integration with Samsara's
+public API. It is not affiliated with, endorsed by, or sponsored by Samsara Inc.
+Samsara® is a registered trademark of Samsara Inc.
+
+Users of this software must provide their own Samsara API credentials and comply
+with Samsara's API terms of service.
+
+This notice previously lived at the bottom of LICENSE. It was moved here because
+appending text to the MIT licence made GitHub classify the file as NOASSERTION
+rather than MIT, which in turn made MCP directories report the project as
+unlicensed. The licence itself is unchanged - it is the standard MIT text.

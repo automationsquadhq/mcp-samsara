@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-DISCLAIMER: This software is an unofficial third-party integration with Samsara's
-public API. It is not affiliated with, endorsed by, or sponsored by Samsara Inc.
-Samsara® is a registered trademark of Samsara Inc.
-
-Users of this software must provide their own Samsara API credentials and comply
-with Samsara's API terms of service.
